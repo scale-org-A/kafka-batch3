@@ -1,0 +1,12 @@
+kafka producer & consumer
+https://docs.google.com/presentation/d/1tIJKyzOJ-rLYSs_qRiQaSNi8iheKSUF9QHGabbJ0cZs/edit?usp=sharing
+
+ksql
+https://docs.google.com/presentation/d/11PdV6zAzzQCMYWshVPOK4xhMzzgUlbd_/edit?usp=sharing&ouid=116008769779639876320&rtpof=true&sd=true
+
+
+Link to trainer notes
+https://nagcloudlab.notion.site/Kafka-Redis-mumbai-81a638271e8f47eb8c6d0b5eaf68faa1?pvs=4
+
+
+
